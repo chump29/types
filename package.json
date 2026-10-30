@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/types",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Custom TypeScript types",
   "keywords": [
     "custom",
@@ -34,14 +34,14 @@
     "updates": "bunx --bun npm-check-updates --dep overrides,dev --cooldown 0 --install never --packageManager bun --peer"
   },
   "lint-staged": {
-    "*": "bun run --bun cspell --no-must-find-files",
-    "*.{json,ts}": "bun run --bun biome ci --error-on-warnings --no-errors-on-unmatched"
+    "*": "bun run --bun cspell --dot --no-must-find-files",
+    "*.{json,md,ts}": "bun run --bun biome ci --error-on-warnings --no-errors-on-unmatched"
   },
   "overrides": {
     "undici-types": "8.12.3"
   },
   "devDependencies": {
-    "@postfmly/config": "^1.6.13",
+    "@postfmly/config": "^1.6.15",
     "bunup": "^0.16.32",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0"
