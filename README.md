@@ -21,7 +21,7 @@
 ### Installation
 
 ```bash
-bun add --dev @postfmly/types
+bun add @postfmly/types
 ```
 
 ### Use
