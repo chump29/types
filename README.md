@@ -1,6 +1,6 @@
 # @postfmly/types
 
-### Custom Typescript types <!-- markdownlint-disable MD001 -->
+### Custom Typescript types
 
 - Nullable
 - Nullish
@@ -8,12 +8,12 @@
 
 ---
 
-![Bun](https://img.shields.io/badge/Bun-1.4.4-informational?style=plastic&logo=bun "Bun")
+![Bun](https://img.shields.io/badge/Bun-1.4.5-informational?style=plastic&logo=bun "Bun")
 
 ![CodeQL](https://github.com/chump29/types/workflows/CodeQL/badge.svg "CodeQL")
 
 ![NO AI](https://img.shields.io/badge/NO-AI-orange?style=plastic "NO AI") &nbsp;
-![License](https://img.shields.io/github/license/chump29/types?style=plastic&color=blueviolet&label=License&logo=gplv3 "GPLv3") &nbsp; <!-- markdownlint-disable MD013 -->
+![License](https://img.shields.io/github/license/chump29/types?style=plastic&color=blueviolet&label=License&logo=gplv3 "GPLv3") &nbsp;
 ![CVE Scan](https://img.shields.io/badge/CVE%20Scan-Pass-success?style=plastic&logo=owasp "CVE Scan")
 
 ---

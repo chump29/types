@@ -1,7 +1,5 @@
-type Nullable<T> = T | null
+export type Nullable<T> = T | null
 
-type Nullish<T> = T | null | undefined
+export type Nullish<T> = T | null | undefined
 
-type Optional<T> = T | undefined
-
-export { type Nullable, type Nullish, type Optional }
+export type Optional<T> = T | undefined
