@@ -7,6 +7,7 @@ const additionalFiles = ["LICENSE", "package.json", "README.md"].toSorted((a: st
 
 export default defineConfig({
   footer: "// ♡ ᓚᘏᗢ ♡",
+  minify: true,
   plugins: [copy(additionalFiles)],
   onSuccess: (): void => console.info(` 🗐  Copying ${additionalFiles.join(", ")}…`),
   unused: {
