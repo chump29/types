@@ -1,11 +1,13 @@
 # @postfmly/types
 
-### Custom Typescript types
+### Custom TypeScript types
 
+- NonEmptyArray
 - Nullable
 - Nullish
 - Optional
 - Prettify
+- ValueOf
 
 ---
 
@@ -19,21 +21,49 @@
 
 ---
 
+### Definitions
+
+| Type               | Definition                      | Description                                                |
+| :----------------- | :------------------------------ | :--------------------------------------------------------- |
+| `NonEmptyArray<T>` | `[T, ...T[]]`                   | Array guaranteed to have at least one element              |
+| `Nullable<T>`      | `T \| null`                     | Value that can also be `null`                              |
+| `Nullish<T>`       | `T \| null \| undefined`        | Value that can also be `null` or `undefined`               |
+| `Optional<T>`      | `T \| undefined`                | Value that can also be `undefined`                         |
+| `Prettify<T>`      | `{ [K in keyof T]: T[K] } & {}` | Flattens intersected object types for cleaner IDE tooltips |
+| `ValueOf<T>`       | `T[keyof T]`                    | Union of all property value types in an object             |
+
 ### Installation
 
 ```bash
 bun add @postfmly/types
 ```
 
-### Use
+### Usage
 
 ```ts
-import { type Nullable, type Nullish, type Optional, type Prettify } from "@postfmly/types"
+import {
+  type NonEmptyArray,
+  type Nullable,
+  type Nullish,
+  type Optional,
+  type Prettify,
+  type ValueOf
+} from "@postfmly/types"
 
-const foo: Nullable<T> = null // T | null
-const bar: Nullish<T> = undefined ?? null // T | null | undefined
-const baz: Optional<T> = undefined // T | undefined
-const qux: Prettify<{ a: string } & { b: boolean }> // { a: string; b: boolean; }
+const excuses: NonEmptyArray<string> = ["User error", "Works on my machine"] // [string, ...string[]]
+const excuse = excuses[Math.floor(Math.random() * excuses.length)] ?? excuses[0] // string (never undefined)
+
+const willpower: Nullable<string> = null // string | null
+
+const weekendPlans: Nullish<string> = undefined // string | null | undefined
+
+const userManualRead: Optional<boolean> = undefined // boolean | undefined
+
+const taco: Prettify<{ shell: string } & { cheese: boolean }> = { shell: "crunchy", cheese: true } // { shell: string; cheese: boolean; }
+
+const Status = { Active: "active", Inactive: "inactive" } as const
+const currentStatus: ValueOf<typeof Status> = "active" // "active" | "inactive"
+console.log(currentStatus === Status.Active) // true
 ```
 
 ---
