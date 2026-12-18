@@ -5,6 +5,7 @@
 - Nullable
 - Nullish
 - Optional
+- Prettify
 
 ---
 
@@ -27,11 +28,12 @@ bun add @postfmly/types
 ### Use
 
 ```ts
-import { Nullable, Nullish, Optional } from "@postfmly/types"
+import { type Nullable, type Nullish, type Optional, type Prettify } from "@postfmly/types"
 
 const foo: Nullable<T> = null // T | null
 const bar: Nullish<T> = undefined ?? null // T | null | undefined
 const baz: Optional<T> = undefined // T | undefined
+const qux: Prettify<{ a: string } & { b: boolean }> // { a: string; b: boolean; }
 ```
 
 ---
