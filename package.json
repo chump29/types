@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/types",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "description": "Custom TypeScript types",
   "keywords": [
     "custom",
@@ -47,12 +47,12 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@postfmly/config": "^1.6.70",
+    "@postfmly/config": "^1.6.73",
     "bunup": "^0.16.32"
   },
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "engines": {
-    "bun": "^1.4.5"
+    "bun": "^1.5.0"
   },
   "engineStrict": true,
   "os": [
